@@ -1,9 +1,9 @@
 **This module depends on**:
 
-* chalk *optional*
+* chalk  *optional*
 * [adm-panel2](https://github.com/Valen-H/Admin-Panel-II)
 * chillout
 * [discord.js](https://discord.js.org/)
 * fs-extra
 * typescript
-* strip-ansi *optional*
+* strip-ansi  *optional*
