@@ -7,3 +7,4 @@
 * fs-extra
 * typescript
 * strip-ansi - *optional*
+* wordnet - *optional*
